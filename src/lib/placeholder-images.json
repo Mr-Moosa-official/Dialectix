@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "ethics",
+      "description": "Abstract concept of ethics and justice",
+      "imageUrl": "https://picsum.photos/seed/dialectix1/800/600",
+      "imageHint": "justice ethics"
+    },
+    {
+      "id": "technology",
+      "description": "Futuristic AI and technology",
+      "imageUrl": "https://picsum.photos/seed/dialectix2/800/600",
+      "imageHint": "technology AI"
+    },
+    {
+      "id": "environment",
+      "description": "Climate change and nature",
+      "imageUrl": "https://picsum.photos/seed/dialectix3/800/600",
+      "imageHint": "nature climate"
+    }
+  ]
 }
